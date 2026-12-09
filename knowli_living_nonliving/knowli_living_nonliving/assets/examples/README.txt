@@ -1,0 +1,1 @@
+Optional: put real photos here named elephant.jpg, stone.png, dog.jpg, rose_plant.jpg, mango_tree.jpg, goldfish.jpg, girl.jpg, chair.jpg, ball.jpg, car.jpg, pencil.jpg, book.jpg, cloud.jpg, butterfly.jpg. The app shows them instead of emoji.

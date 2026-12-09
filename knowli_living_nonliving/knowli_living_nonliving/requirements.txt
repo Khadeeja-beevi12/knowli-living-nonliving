@@ -1,0 +1,17 @@
+# --- core ---
+numpy
+pandas
+scikit-learn
+joblib
+matplotlib
+pillow
+# --- API + app ---
+fastapi
+uvicorn[standard]
+pydantic>=2
+gradio>=5,<6
+# --- QR code ---
+qrcode[pil]
+# --- best accuracy (understands word meaning). Large download (~1-2 GB with torch).
+# If you cannot install it, delete this line and run:  python train.py --backend tfidf
+sentence-transformers

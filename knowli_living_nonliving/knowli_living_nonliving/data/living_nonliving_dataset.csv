@@ -1,0 +1,1001 @@
+object_name,grows,needs_food,needs_water,breathes,label
+Salamander,1,1,1,1,Living
+Tricycle,0,0,0,0,Non-living
+Herring,1,1,1,1,Living
+Bluebell,1,1,1,1,Living
+Rain tree,1,1,1,1,Living
+Metro train,0,0,0,0,Non-living
+Leopard,1,1,1,1,Living
+Fern,1,1,1,1,Living
+Palm tree,1,1,1,1,Living
+Pear tree,1,1,1,1,Living
+Soap,0,0,0,0,Non-living
+Electric wire,0,0,0,0,Non-living
+Jackfruit tree,1,1,1,1,Living
+Banana plant,1,1,1,1,Living
+Betta fish,1,1,1,1,Living
+Rope bundle,0,0,0,0,Non-living
+Girl,1,1,1,1,Living
+Cod,1,1,1,1,Living
+Hen,1,1,1,1,Living
+Hail,0,0,0,0,Non-living
+Traffic cone,0,0,0,0,Non-living
+Peepal tree,1,1,1,1,Living
+Aeroplane,0,0,0,0,Non-living
+Catla,1,1,1,1,Living
+Mars,0,0,0,0,Non-living
+Pony,1,1,1,1,Living
+Seaweed,1,1,1,1,Living
+Telephone,0,0,0,0,Non-living
+Calf,1,1,1,1,Living
+Muskmelon plant,1,1,1,1,Living
+Shoe,0,0,0,0,Non-living
+Pliers,0,0,0,0,Non-living
+Donkey,1,1,1,1,Living
+Kangaroo,1,1,1,1,Living
+Tube well,0,0,0,0,Non-living
+Cymbal,0,0,0,0,Non-living
+Tank,0,0,0,0,Non-living
+Sorghum plant,1,1,1,1,Living
+Fountain,0,0,0,0,Non-living
+Prawn,1,1,1,1,Living
+Dog,1,1,1,1,Living
+Landline phone,0,0,0,0,Non-living
+Satellite,0,0,0,0,Non-living
+Steering wheel,0,0,0,0,Non-living
+Water wheel,0,0,0,0,Non-living
+Oyster,1,1,1,1,Living
+Steel plate,0,0,0,0,Non-living
+Magnifying glass,0,0,0,0,Non-living
+Geyser,0,0,0,0,Non-living
+Walking stick,0,0,0,0,Non-living
+Cobra,1,1,1,1,Living
+Crow,1,1,1,1,Living
+Sand dune,0,0,0,0,Non-living
+Egret,1,1,1,1,Living
+Cradle,0,0,0,0,Non-living
+Millet plant,1,1,1,1,Living
+Map,0,0,0,0,Non-living
+Tick,1,1,1,1,Living
+Candle stand,0,0,0,0,Non-living
+Truck,0,0,0,0,Non-living
+Bamboo,1,1,1,1,Living
+Sheep,1,1,1,1,Living
+Currency note,0,0,0,0,Non-living
+Passport,0,0,0,0,Non-living
+Dove,1,1,1,1,Living
+Woodpecker,1,1,1,1,Living
+Bell,0,0,0,0,Non-living
+Jellyfish,1,1,1,1,Living
+Flax plant,1,1,1,1,Living
+Tabla,0,0,0,0,Non-living
+Prism,0,0,0,0,Non-living
+Hornet,1,1,1,1,Living
+Woman,1,1,1,1,Living
+Church,0,0,0,0,Non-living
+Soybean plant,1,1,1,1,Living
+Gorilla,1,1,1,1,Living
+Stool,0,0,0,0,Non-living
+Kelp,1,1,1,1,Living
+Planet,0,0,0,0,Non-living
+Rock,0,0,0,0,Non-living
+Grasshopper,1,1,1,1,Living
+Pansy,1,1,1,1,Living
+Life jacket,0,0,0,0,Non-living
+Clay soil,0,0,0,0,Non-living
+Bridge,0,0,0,0,Non-living
+Geranium,1,1,1,1,Living
+Gate,0,0,0,0,Non-living
+Volleyball,0,0,0,0,Non-living
+Test tube,0,0,0,0,Non-living
+Horse,1,1,1,1,Living
+Olive tree,1,1,1,1,Living
+Monkey,1,1,1,1,Living
+Child,1,1,1,1,Living
+Zinnia,1,1,1,1,Living
+Frangipani,1,1,1,1,Living
+Ice cream cup,0,0,0,0,Non-living
+Comet,0,0,0,0,Non-living
+Drum barrel,0,0,0,0,Non-living
+Belt,0,0,0,0,Non-living
+Koi fish,1,1,1,1,Living
+Teak tree,1,1,1,1,Living
+Guppy,1,1,1,1,Living
+Ferret,1,1,1,1,Living
+Hornbill,1,1,1,1,Living
+Mealworm,1,1,1,1,Living
+Hair clip,0,0,0,0,Non-living
+Newspaper,0,0,0,0,Non-living
+Stingray,1,1,1,1,Living
+Flamingo,1,1,1,1,Living
+Mule,1,1,1,1,Living
+Mango sapling,1,1,1,1,Living
+Kite bird,1,1,1,1,Living
+Silk cotton tree,1,1,1,1,Living
+Albatross,1,1,1,1,Living
+Bull,1,1,1,1,Living
+Police van,0,0,0,0,Non-living
+Flea,1,1,1,1,Living
+Bore well,0,0,0,0,Non-living
+Anchovy,1,1,1,1,Living
+Violet,1,1,1,1,Living
+Paper bag,0,0,0,0,Non-living
+Grapefruit tree,1,1,1,1,Living
+Ashtray,0,0,0,0,Non-living
+Bird feeder,0,0,0,0,Non-living
+Dog leash,0,0,0,0,Non-living
+Wheat plant,1,1,1,1,Living
+Oxygen cylinder,0,0,0,0,Non-living
+Emu,1,1,1,1,Living
+Tiger,1,1,1,1,Living
+Mahogany tree,1,1,1,1,Living
+Porpoise,1,1,1,1,Living
+Steam,0,0,0,0,Non-living
+Bicycle,0,0,0,0,Non-living
+Alarm bell,0,0,0,0,Non-living
+Skyscraper,0,0,0,0,Non-living
+Lettuce plant,1,1,1,1,Living
+Copper,0,0,0,0,Non-living
+Garden spider,1,1,1,1,Living
+Motorcycle,0,0,0,0,Non-living
+Stapler,0,0,0,0,Non-living
+Fire extinguisher,0,0,0,0,Non-living
+Cactus plant,1,1,1,1,Living
+Magnet,0,0,0,0,Non-living
+Scarecrow,0,0,0,0,Non-living
+Mimosa,1,1,1,1,Living
+Bean plant,1,1,1,1,Living
+Jeep,0,0,0,0,Non-living
+Thread reel,0,0,0,0,Non-living
+Tissue paper,0,0,0,0,Non-living
+Cockroach,1,1,1,1,Living
+Fig tree,1,1,1,1,Living
+Carpet,0,0,0,0,Non-living
+Pizza box,0,0,0,0,Non-living
+Aloe vera,1,1,1,1,Living
+Goat,1,1,1,1,Living
+Mint plant,1,1,1,1,Living
+Cake box,0,0,0,0,Non-living
+Chisel,0,0,0,0,Non-living
+Spanner,0,0,0,0,Non-living
+Weighing scale,0,0,0,0,Non-living
+Rat,1,1,1,1,Living
+Swordfish,1,1,1,1,Living
+Kingfisher,1,1,1,1,Living
+Violin,0,0,0,0,Non-living
+Squid,1,1,1,1,Living
+Morning glory,1,1,1,1,Living
+Saucer,0,0,0,0,Non-living
+Straw,0,0,0,0,Non-living
+Hot air balloon,0,0,0,0,Non-living
+Ice cube,0,0,0,0,Non-living
+Backpack,0,0,0,0,Non-living
+Mobile phone,0,0,0,0,Non-living
+Spruce tree,1,1,1,1,Living
+Walkie talkie,0,0,0,0,Non-living
+Starfish,1,1,1,1,Living
+Auto rickshaw,0,0,0,0,Non-living
+Orangutan,1,1,1,1,Living
+Silkworm,1,1,1,1,Living
+Fishing rod,0,0,0,0,Non-living
+Drum,0,0,0,0,Non-living
+Socket,0,0,0,0,Non-living
+Magazine,0,0,0,0,Non-living
+Hilsa,1,1,1,1,Living
+Rocket,0,0,0,0,Non-living
+Ticket,0,0,0,0,Non-living
+Cotton plant,1,1,1,1,Living
+Giraffe,1,1,1,1,Living
+Sparrow,1,1,1,1,Living
+Memory card,0,0,0,0,Non-living
+Parrot,1,1,1,1,Living
+Sea grass,1,1,1,1,Living
+Mother,1,1,1,1,Living
+Paint brush,0,0,0,0,Non-living
+Viper,1,1,1,1,Living
+Eucalyptus tree,1,1,1,1,Living
+Oak tree,1,1,1,1,Living
+Chrysanthemum,1,1,1,1,Living
+Window,0,0,0,0,Non-living
+Set square,0,0,0,0,Non-living
+Bank,0,0,0,0,Non-living
+Zip,0,0,0,0,Non-living
+Crutch,0,0,0,0,Non-living
+Skink,1,1,1,1,Living
+Chalk stone,0,0,0,0,Non-living
+Lunch box,0,0,0,0,Non-living
+Moth,1,1,1,1,Living
+Microscope,0,0,0,0,Non-living
+Palmyra palm,1,1,1,1,Living
+Moose,1,1,1,1,Living
+Chair,0,0,0,0,Non-living
+Lock,0,0,0,0,Non-living
+Stadium,0,0,0,0,Non-living
+Desk,0,0,0,0,Non-living
+Mangrove tree,1,1,1,1,Living
+Angelfish,1,1,1,1,Living
+Amla tree,1,1,1,1,Living
+Carrot plant,1,1,1,1,Living
+Cauliflower plant,1,1,1,1,Living
+Punching machine,0,0,0,0,Non-living
+Market,0,0,0,0,Non-living
+Bitter gourd plant,1,1,1,1,Living
+Skirt,0,0,0,0,Non-living
+Room heater,0,0,0,0,Non-living
+Tailorbird,1,1,1,1,Living
+Thyme,1,1,1,1,Living
+Cooking pot,0,0,0,0,Non-living
+Tin can,0,0,0,0,Non-living
+Ridge gourd plant,1,1,1,1,Living
+Purse,0,0,0,0,Non-living
+Park bench,0,0,0,0,Non-living
+Bougainvillea,1,1,1,1,Living
+Tulip,1,1,1,1,Living
+Brother,1,1,1,1,Living
+Fence,0,0,0,0,Non-living
+Plum tree,1,1,1,1,Living
+Crocodile,1,1,1,1,Living
+Highlighter,0,0,0,0,Non-living
+Baby,1,1,1,1,Living
+Hummingbird,1,1,1,1,Living
+Dew,0,0,0,0,Non-living
+Hill,0,0,0,0,Non-living
+Mist,0,0,0,0,Non-living
+Pipe,0,0,0,0,Non-living
+Dill plant,1,1,1,1,Living
+Duckweed,1,1,1,1,Living
+Father,1,1,1,1,Living
+Chimpanzee,1,1,1,1,Living
+Coriander plant,1,1,1,1,Living
+Water lily,1,1,1,1,Living
+Swan,1,1,1,1,Living
+Zucchini plant,1,1,1,1,Living
+Passion fruit vine,1,1,1,1,Living
+Maize plant,1,1,1,1,Living
+Chart paper,0,0,0,0,Non-living
+Floor,0,0,0,0,Non-living
+Pulley,0,0,0,0,Non-living
+Mountain,0,0,0,0,Non-living
+Moss,1,1,1,1,Living
+Chess board,0,0,0,0,Non-living
+Anvil,0,0,0,0,Non-living
+Balsam,1,1,1,1,Living
+Paper clip,0,0,0,0,Non-living
+Tyre,0,0,0,0,Non-living
+Garden snail,1,1,1,1,Living
+Stopwatch,0,0,0,0,Non-living
+Shawl,0,0,0,0,Non-living
+Salmon,1,1,1,1,Living
+Louse,1,1,1,1,Living
+Wallet,0,0,0,0,Non-living
+Jumping spider,1,1,1,1,Living
+Radio set,0,0,0,0,Non-living
+Diary,0,0,0,0,Non-living
+Coin,0,0,0,0,Non-living
+Owl,1,1,1,1,Living
+Air conditioner,0,0,0,0,Non-living
+Cormorant,1,1,1,1,Living
+Wild dog,1,1,1,1,Living
+Brass lamp,0,0,0,0,Non-living
+Building,0,0,0,0,Non-living
+Kettle,0,0,0,0,Non-living
+Parachute,0,0,0,0,Non-living
+Sunglasses,0,0,0,0,Non-living
+Drawing sheet,0,0,0,0,Non-living
+Grinding stone,0,0,0,0,Non-living
+Bindi,0,0,0,0,Non-living
+Toothpaste,0,0,0,0,Non-living
+Slipper,0,0,0,0,Non-living
+Pen drive,0,0,0,0,Non-living
+Pigeon,1,1,1,1,Living
+Engine,0,0,0,0,Non-living
+Robin,1,1,1,1,Living
+Smart watch,0,0,0,0,Non-living
+Door handle,0,0,0,0,Non-living
+Camellia,1,1,1,1,Living
+Photograph,0,0,0,0,Non-living
+Bus stand,0,0,0,0,Non-living
+Beetroot plant,1,1,1,1,Living
+Safety pin,0,0,0,0,Non-living
+Pole,0,0,0,0,Non-living
+Lemur,1,1,1,1,Living
+Redwood tree,1,1,1,1,Living
+Porcupine,1,1,1,1,Living
+Sleeping bag,0,0,0,0,Non-living
+Cinnamon tree,1,1,1,1,Living
+Eagle,1,1,1,1,Living
+Pickle jar,0,0,0,0,Non-living
+Lion,1,1,1,1,Living
+Pineapple plant,1,1,1,1,Living
+Yam plant,1,1,1,1,Living
+Turnip plant,1,1,1,1,Living
+Beetle,1,1,1,1,Living
+Housefly,1,1,1,1,Living
+Paint box,0,0,0,0,Non-living
+Rice plant,1,1,1,1,Living
+Helmet,0,0,0,0,Non-living
+Flower vase,0,0,0,0,Non-living
+Walrus,1,1,1,1,Living
+Piano,0,0,0,0,Non-living
+Socks,0,0,0,0,Non-living
+Earthworm,1,1,1,1,Living
+Scissors,0,0,0,0,Non-living
+Joystick,0,0,0,0,Non-living
+Crane machine,0,0,0,0,Non-living
+Grass,1,1,1,1,Living
+Ruler,0,0,0,0,Non-living
+Plastic cup,0,0,0,0,Non-living
+Fan,0,0,0,0,Non-living
+Neem tree,1,1,1,1,Living
+Trophy,0,0,0,0,Non-living
+Ivy,1,1,1,1,Living
+Peacock,1,1,1,1,Living
+Tuberose,1,1,1,1,Living
+Boy,1,1,1,1,Living
+Marigold,1,1,1,1,Living
+Llama,1,1,1,1,Living
+Eel,1,1,1,1,Living
+Pencil,0,0,0,0,Non-living
+Pond algae,1,1,1,1,Living
+Sticker,0,0,0,0,Non-living
+Milk packet,0,0,0,0,Non-living
+Rat snake,1,1,1,1,Living
+Ostrich,1,1,1,1,Living
+Lamp stand,0,0,0,0,Non-living
+Koala,1,1,1,1,Living
+Helicopter,0,0,0,0,Non-living
+Ant,1,1,1,1,Living
+Thermos flask,0,0,0,0,Non-living
+Zebra,1,1,1,1,Living
+Concrete,0,0,0,0,Non-living
+Needle,0,0,0,0,Non-living
+Gardener,1,1,1,1,Living
+Sewing machine,0,0,0,0,Non-living
+Custard apple tree,1,1,1,1,Living
+Cosmos,1,1,1,1,Living
+Dahlia,1,1,1,1,Living
+Iguana,1,1,1,1,Living
+Skunk,1,1,1,1,Living
+Textbook,0,0,0,0,Non-living
+Shrimp,1,1,1,1,Living
+Groundnut plant,1,1,1,1,Living
+Doctor,1,1,1,1,Living
+Sweet potato plant,1,1,1,1,Living
+Water tap,0,0,0,0,Non-living
+Banyan sapling,1,1,1,1,Living
+File tool,0,0,0,0,Non-living
+Cherry tree,1,1,1,1,Living
+Red ant,1,1,1,1,Living
+Button,0,0,0,0,Non-living
+Star fruit tree,1,1,1,1,Living
+Key,0,0,0,0,Non-living
+Film roll,0,0,0,0,Non-living
+Crutches,0,0,0,0,Non-living
+Canal,0,0,0,0,Non-living
+Calculator,0,0,0,0,Non-living
+Toy robot,0,0,0,0,Non-living
+Chilli plant,1,1,1,1,Living
+Lentil plant,1,1,1,1,Living
+Toy car,0,0,0,0,Non-living
+Gloves,0,0,0,0,Non-living
+Sea water,0,0,0,0,Non-living
+Cedar tree,1,1,1,1,Living
+Tuna,1,1,1,1,Living
+Coat,0,0,0,0,Non-living
+Pen stand,0,0,0,0,Non-living
+Hermit crab,1,1,1,1,Living
+Spectacle case,0,0,0,0,Non-living
+Plastic bag,0,0,0,0,Non-living
+Paper boat,0,0,0,0,Non-living
+Firefly,1,1,1,1,Living
+Soda can,0,0,0,0,Non-living
+Street light,0,0,0,0,Non-living
+Gravel,0,0,0,0,Non-living
+Potato plant,1,1,1,1,Living
+Hibiscus shrub,1,1,1,1,Living
+Signal flag,0,0,0,0,Non-living
+Road,0,0,0,0,Non-living
+Paper cup,0,0,0,0,Non-living
+Puppy,1,1,1,1,Living
+Wolf,1,1,1,1,Living
+Ball,0,0,0,0,Non-living
+Basket,0,0,0,0,Non-living
+Paint can,0,0,0,0,Non-living
+Sea lion,1,1,1,1,Living
+Mug,0,0,0,0,Non-living
+Buffalo,1,1,1,1,Living
+Rock salt,0,0,0,0,Non-living
+Electric pole,0,0,0,0,Non-living
+Colour pencil,0,0,0,0,Non-living
+Swing,0,0,0,0,Non-living
+Crossandra,1,1,1,1,Living
+Jupiter,0,0,0,0,Non-living
+Clay lamp,0,0,0,0,Non-living
+Keyboard,0,0,0,0,Non-living
+Wren,1,1,1,1,Living
+Periwinkle,1,1,1,1,Living
+Rickshaw,0,0,0,0,Non-living
+Calendar,0,0,0,0,Non-living
+Cheetah,1,1,1,1,Living
+Tamarind tree,1,1,1,1,Living
+Frying pan,0,0,0,0,Non-living
+Daisy,1,1,1,1,Living
+Walnut tree,1,1,1,1,Living
+Power plant,0,0,0,0,Non-living
+Shovel,0,0,0,0,Non-living
+Floppy disk,0,0,0,0,Non-living
+Money plant,1,1,1,1,Living
+Spider,1,1,1,1,Living
+LED bulb,0,0,0,0,Non-living
+Sunbird,1,1,1,1,Living
+Hat,0,0,0,0,Non-living
+Turtle,1,1,1,1,Living
+Laptop,0,0,0,0,Non-living
+Guinea pig,1,1,1,1,Living
+Pearl oyster,1,1,1,1,Living
+Solar panel,0,0,0,0,Non-living
+Tea plant,1,1,1,1,Living
+Windmill,0,0,0,0,Non-living
+Matchstick,0,0,0,0,Non-living
+Coffee plant,1,1,1,1,Living
+Bulbul,1,1,1,1,Living
+Necklace,0,0,0,0,Non-living
+Spice box,0,0,0,0,Non-living
+Wildebeest,1,1,1,1,Living
+Stork,1,1,1,1,Living
+Grandmother,1,1,1,1,Living
+Poster,0,0,0,0,Non-living
+Iron,0,0,0,0,Non-living
+Sea urchin,1,1,1,1,Living
+King cobra,1,1,1,1,Living
+Willow tree,1,1,1,1,Living
+Hoe,0,0,0,0,Non-living
+Bungalow,0,0,0,0,Non-living
+Envelope,0,0,0,0,Non-living
+Steamer,0,0,0,0,Non-living
+Termite,1,1,1,1,Living
+Okra plant,1,1,1,1,Living
+Oregano plant,1,1,1,1,Living
+Black gram plant,1,1,1,1,Living
+Clownfish,1,1,1,1,Living
+Inverter,0,0,0,0,Non-living
+Face mask,0,0,0,0,Non-living
+Hibiscus,1,1,1,1,Living
+Beaker,0,0,0,0,Non-living
+Paintbrush roller,0,0,0,0,Non-living
+Arecanut palm,1,1,1,1,Living
+Tractor,0,0,0,0,Non-living
+Rabbit,1,1,1,1,Living
+Cling film,0,0,0,0,Non-living
+Anteater,1,1,1,1,Living
+Strawberry plant,1,1,1,1,Living
+Barracuda,1,1,1,1,Living
+Jasmine plant,1,1,1,1,Living
+Tomato plant,1,1,1,1,Living
+Nilgai,1,1,1,1,Living
+Microwave oven,0,0,0,0,Non-living
+Well,0,0,0,0,Non-living
+Mongoose,1,1,1,1,Living
+Cricket bat,0,0,0,0,Non-living
+Xylophone,0,0,0,0,Non-living
+Ludo board,0,0,0,0,Non-living
+Railway station,0,0,0,0,Non-living
+Watch strap,0,0,0,0,Non-living
+Petunia,1,1,1,1,Living
+Warthog,1,1,1,1,Living
+Carp,1,1,1,1,Living
+Duckling,1,1,1,1,Living
+Lantern,0,0,0,0,Non-living
+Tulsi plant,1,1,1,1,Living
+Caterpillar,1,1,1,1,Living
+Anaconda,1,1,1,1,Living
+Antelope,1,1,1,1,Living
+Bottle cap,0,0,0,0,Non-living
+Water heater,0,0,0,0,Non-living
+Honey bee,1,1,1,1,Living
+Submarine,0,0,0,0,Non-living
+Rubber tube,0,0,0,0,Non-living
+Crab,1,1,1,1,Living
+Dragonfly,1,1,1,1,Living
+Railway track,0,0,0,0,Non-living
+Suitcase,0,0,0,0,Non-living
+Chocolate wrapper,0,0,0,0,Non-living
+Scorpion,1,1,1,1,Living
+Knife,0,0,0,0,Non-living
+Chickpea plant,1,1,1,1,Living
+Gladiolus,1,1,1,1,Living
+Nail cutter,0,0,0,0,Non-living
+Video game console,0,0,0,0,Non-living
+Cocoa plant,1,1,1,1,Living
+Ebony tree,1,1,1,1,Living
+Clay,0,0,0,0,Non-living
+Glass,0,0,0,0,Non-living
+Frock,0,0,0,0,Non-living
+Wall,0,0,0,0,Non-living
+Barley plant,1,1,1,1,Living
+Protractor,0,0,0,0,Non-living
+Jamun tree,1,1,1,1,Living
+Cello tape,0,0,0,0,Non-living
+Van,0,0,0,0,Non-living
+Earring,0,0,0,0,Non-living
+Jigsaw puzzle,0,0,0,0,Non-living
+Dingo,1,1,1,1,Living
+Sieve,0,0,0,0,Non-living
+Pet bowl,0,0,0,0,Non-living
+Footpath,0,0,0,0,Non-living
+Raincoat,0,0,0,0,Non-living
+Chimney,0,0,0,0,Non-living
+Almirah,0,0,0,0,Non-living
+Ocean,0,0,0,0,Non-living
+Mustard plant,1,1,1,1,Living
+Celery plant,1,1,1,1,Living
+Bush,1,1,1,1,Living
+Swimming pool,0,0,0,0,Non-living
+Mouse,1,1,1,1,Living
+Bamboo palm,1,1,1,1,Living
+Maple tree,1,1,1,1,Living
+Toothbrush,0,0,0,0,Non-living
+Dam,0,0,0,0,Non-living
+Sketch pen,0,0,0,0,Non-living
+Radio,0,0,0,0,Non-living
+Cactus,1,1,1,1,Living
+Quail,1,1,1,1,Living
+Bowl,0,0,0,0,Non-living
+Paper plate,0,0,0,0,Non-living
+Bermuda grass,1,1,1,1,Living
+Parsley plant,1,1,1,1,Living
+Platypus,1,1,1,1,Living
+Temple,0,0,0,0,Non-living
+Wheelbarrow,0,0,0,0,Non-living
+Jute plant,1,1,1,1,Living
+Tape measure,0,0,0,0,Non-living
+Meerkat,1,1,1,1,Living
+Screwdriver,0,0,0,0,Non-living
+Chopping board,0,0,0,0,Non-living
+Polar bear,1,1,1,1,Living
+Robot,0,0,0,0,Non-living
+Crab spider,1,1,1,1,Living
+Buttercup,1,1,1,1,Living
+Plough,0,0,0,0,Non-living
+Shuttlecock,0,0,0,0,Non-living
+Barricade,0,0,0,0,Non-living
+Partridge,1,1,1,1,Living
+Sea snail,1,1,1,1,Living
+Dice,0,0,0,0,Non-living
+Whiteboard,0,0,0,0,Non-living
+Nightingale,1,1,1,1,Living
+Salt,0,0,0,0,Non-living
+Orange tree,1,1,1,1,Living
+Snowflake,0,0,0,0,Non-living
+Newt,1,1,1,1,Living
+Signboard,0,0,0,0,Non-living
+Dung beetle,1,1,1,1,Living
+Centipede,1,1,1,1,Living
+Ladybird,1,1,1,1,Living
+Teapot,0,0,0,0,Non-living
+Cable car,0,0,0,0,Non-living
+Cricket,1,1,1,1,Living
+Canary,1,1,1,1,Living
+Limestone,0,0,0,0,Non-living
+Bookmark,0,0,0,0,Non-living
+Sloth,1,1,1,1,Living
+Rope ladder,0,0,0,0,Non-living
+Wasp,1,1,1,1,Living
+Oil can,0,0,0,0,Non-living
+Earthen pot,0,0,0,0,Non-living
+Swallow,1,1,1,1,Living
+Spinning top,0,0,0,0,Non-living
+Earth,0,0,0,0,Non-living
+Lamp post,0,0,0,0,Non-living
+Reindeer,1,1,1,1,Living
+Shorts,0,0,0,0,Non-living
+Tissue box,0,0,0,0,Non-living
+Sweet pea,1,1,1,1,Living
+School bag,0,0,0,0,Non-living
+Lilac,1,1,1,1,Living
+Sandfly,1,1,1,1,Living
+Rosemary,1,1,1,1,Living
+Railway coach,0,0,0,0,Non-living
+Millipede,1,1,1,1,Living
+Marker pen,0,0,0,0,Non-living
+Bat,1,1,1,1,Living
+Cashew tree,1,1,1,1,Living
+Factory,0,0,0,0,Non-living
+Cave,0,0,0,0,Non-living
+Hawk,1,1,1,1,Living
+Cloud,0,0,0,0,Non-living
+Axe,0,0,0,0,Non-living
+Sweater,0,0,0,0,Non-living
+Sugarcane,1,1,1,1,Living
+Dining table,0,0,0,0,Non-living
+Marigold plant,1,1,1,1,Living
+Snake plant,1,1,1,1,Living
+Pea plant,1,1,1,1,Living
+Python,1,1,1,1,Living
+Dressing table,0,0,0,0,Non-living
+Tram,0,0,0,0,Non-living
+Building blocks,0,0,0,0,Non-living
+Drone,0,0,0,0,Non-living
+Door,0,0,0,0,Non-living
+Peach tree,1,1,1,1,Living
+Seal,1,1,1,1,Living
+Bison,1,1,1,1,Living
+Monitor lizard,1,1,1,1,Living
+Toucan,1,1,1,1,Living
+Lampshade,0,0,0,0,Non-living
+Bird cage,0,0,0,0,Non-living
+Venus flytrap,1,1,1,1,Living
+Panther,1,1,1,1,Living
+Slug,1,1,1,1,Living
+Brooch,0,0,0,0,Non-living
+Cassia tree,1,1,1,1,Living
+Water purifier,0,0,0,0,Non-living
+Rhinoceros,1,1,1,1,Living
+Mushroom,1,1,1,1,Living
+Tractor trailer,0,0,0,0,Non-living
+Seagull,1,1,1,1,Living
+Sunflower plant,1,1,1,1,Living
+Medal,0,0,0,0,Non-living
+Pen,0,0,0,0,Non-living
+Sister,1,1,1,1,Living
+Rose plant,1,1,1,1,Living
+Gramophone,0,0,0,0,Non-living
+Magpie,1,1,1,1,Living
+Ladder,0,0,0,0,Non-living
+Nurse,1,1,1,1,Living
+Palace,0,0,0,0,Non-living
+Fenugreek plant,1,1,1,1,Living
+Tennis racket,0,0,0,0,Non-living
+Trunk,0,0,0,0,Non-living
+Oven,0,0,0,0,Non-living
+Turmeric plant,1,1,1,1,Living
+Stick insect,1,1,1,1,Living
+Garden lizard,1,1,1,1,Living
+Mandrill,1,1,1,1,Living
+Jade plant,1,1,1,1,Living
+Cockatoo,1,1,1,1,Living
+Hammer,0,0,0,0,Non-living
+Spade,0,0,0,0,Non-living
+Neem sapling,1,1,1,1,Living
+Student,1,1,1,1,Living
+Seahorse,1,1,1,1,Living
+Air,0,0,0,0,Non-living
+Washing machine,0,0,0,0,Non-living
+Car,0,0,0,0,Non-living
+Hyacinth,1,1,1,1,Living
+Study table,0,0,0,0,Non-living
+Jay,1,1,1,1,Living
+Butterfly,1,1,1,1,Living
+Jute bag,0,0,0,0,Non-living
+Paint bucket,0,0,0,0,Non-living
+Jacaranda tree,1,1,1,1,Living
+Slide,0,0,0,0,Non-living
+Canoe,0,0,0,0,Non-living
+Plastic bottle,0,0,0,0,Non-living
+Primrose,1,1,1,1,Living
+House,0,0,0,0,Non-living
+Fox,1,1,1,1,Living
+Paddy plant,1,1,1,1,Living
+Mulberry tree,1,1,1,1,Living
+Dolphin,1,1,1,1,Living
+Compass,0,0,0,0,Non-living
+Microphone,0,0,0,0,Non-living
+Cuckoo,1,1,1,1,Living
+Headphones,0,0,0,0,Non-living
+Gecko,1,1,1,1,Living
+Volcano,0,0,0,0,Non-living
+Jeans,0,0,0,0,Non-living
+Tape,0,0,0,0,Non-living
+Mussel,1,1,1,1,Living
+Alarm clock,0,0,0,0,Non-living
+Leech,1,1,1,1,Living
+Aster,1,1,1,1,Living
+Globe,0,0,0,0,Non-living
+Bumblebee,1,1,1,1,Living
+Gulmohar tree,1,1,1,1,Living
+Clock,0,0,0,0,Non-living
+Dictionary,0,0,0,0,Non-living
+Wild boar,1,1,1,1,Living
+Wheelchair,0,0,0,0,Non-living
+Pig,1,1,1,1,Living
+Guava tree,1,1,1,1,Living
+Ginger plant,1,1,1,1,Living
+Doll,0,0,0,0,Non-living
+Deer,1,1,1,1,Living
+See-saw,0,0,0,0,Non-living
+Sapota tree,1,1,1,1,Living
+Window glass,0,0,0,0,Non-living
+Scooter bike,0,0,0,0,Non-living
+Cart wheel,0,0,0,0,Non-living
+Rope,0,0,0,0,Non-living
+Tarantula,1,1,1,1,Living
+Heron,1,1,1,1,Living
+Water,0,0,0,0,Non-living
+Pumpkin plant,1,1,1,1,Living
+Bee,1,1,1,1,Living
+Birch tree,1,1,1,1,Living
+Moon,0,0,0,0,Non-living
+Man,1,1,1,1,Living
+Football goalpost,0,0,0,0,Non-living
+Cardamom plant,1,1,1,1,Living
+Binoculars,0,0,0,0,Non-living
+Steel almirah,0,0,0,0,Non-living
+Stream,0,0,0,0,Non-living
+Mud,0,0,0,0,Non-living
+Clay toy,0,0,0,0,Non-living
+Gibbon,1,1,1,1,Living
+Goldfish,1,1,1,1,Living
+Water bottle,0,0,0,0,Non-living
+Harmonium,0,0,0,0,Non-living
+Speed boat,0,0,0,0,Non-living
+Touch-me-not plant,1,1,1,1,Living
+Elephant,1,1,1,1,Living
+Lego brick,0,0,0,0,Non-living
+Farmer,1,1,1,1,Living
+Creeper,1,1,1,1,Living
+Teacher,1,1,1,1,Living
+Torch,0,0,0,0,Non-living
+Apartment,0,0,0,0,Non-living
+Weevil,1,1,1,1,Living
+Komodo dragon,1,1,1,1,Living
+Pillar,0,0,0,0,Non-living
+Bulb,0,0,0,0,Non-living
+Antlion,1,1,1,1,Living
+Skateboard,0,0,0,0,Non-living
+Notice board,0,0,0,0,Non-living
+Garlic plant,1,1,1,1,Living
+Comic book,0,0,0,0,Non-living
+Gazelle,1,1,1,1,Living
+First aid box,0,0,0,0,Non-living
+Lobster,1,1,1,1,Living
+Pomfret,1,1,1,1,Living
+Tambourine,0,0,0,0,Non-living
+Thread,0,0,0,0,Non-living
+Ribbon roll,0,0,0,0,Non-living
+Wash basin,0,0,0,0,Non-living
+Queen bee,1,1,1,1,Living
+Tree frog,1,1,1,1,Living
+Rye plant,1,1,1,1,Living
+Brinjal plant,1,1,1,1,Living
+Snapdragon,1,1,1,1,Living
+Pomegranate tree,1,1,1,1,Living
+Hamster,1,1,1,1,Living
+Elm tree,1,1,1,1,Living
+Yak,1,1,1,1,Living
+Letter box,0,0,0,0,Non-living
+Curry leaf plant,1,1,1,1,Living
+Greeting card,0,0,0,0,Non-living
+Octopus,1,1,1,1,Living
+Basil,1,1,1,1,Living
+Drill machine,0,0,0,0,Non-living
+Kurta,0,0,0,0,Non-living
+Camera,0,0,0,0,Non-living
+Myna,1,1,1,1,Living
+Tobacco plant,1,1,1,1,Living
+Rooster,1,1,1,1,Living
+Saturn,0,0,0,0,Non-living
+Locust,1,1,1,1,Living
+Glass bottle,0,0,0,0,Non-living
+Roller skates,0,0,0,0,Non-living
+Monitor,0,0,0,0,Non-living
+Fruit fly,1,1,1,1,Living
+Lamb,1,1,1,1,Living
+School uniform,0,0,0,0,Non-living
+Hyena,1,1,1,1,Living
+Coffee table,0,0,0,0,Non-living
+Cattail,1,1,1,1,Living
+Ferry,0,0,0,0,Non-living
+Tie,0,0,0,0,Non-living
+Scanner,0,0,0,0,Non-living
+Orange tree sapling,1,1,1,1,Living
+Radish plant,1,1,1,1,Living
+Bench,0,0,0,0,Non-living
+Name plate,0,0,0,0,Non-living
+Palash tree,1,1,1,1,Living
+Foal,1,1,1,1,Living
+Hearing aid,0,0,0,0,Non-living
+Capsicum plant,1,1,1,1,Living
+Flag,0,0,0,0,Non-living
+File folder,0,0,0,0,Non-living
+Lily,1,1,1,1,Living
+Mango tree,1,1,1,1,Living
+Bryophyllum,1,1,1,1,Living
+Baboon,1,1,1,1,Living
+Tadpole,1,1,1,1,Living
+Tennis ball,0,0,0,0,Non-living
+Colocasia plant,1,1,1,1,Living
+Frog,1,1,1,1,Living
+Handbag,0,0,0,0,Non-living
+Panda,1,1,1,1,Living
+Granite,0,0,0,0,Non-living
+Plug,0,0,0,0,Non-living
+Nut,0,0,0,0,Non-living
+Ragi plant,1,1,1,1,Living
+Vulture,1,1,1,1,Living
+Rose,1,1,1,1,Living
+Crayon,0,0,0,0,Non-living
+Television,0,0,0,0,Non-living
+Chick,1,1,1,1,Living
+Flash drive,0,0,0,0,Non-living
+Rangoli powder,0,0,0,0,Non-living
+Sea turtle,1,1,1,1,Living
+Sanitizer bottle,0,0,0,0,Non-living
+Bolt,0,0,0,0,Non-living
+Toy aeroplane,0,0,0,0,Non-living
+Bottle gourd plant,1,1,1,1,Living
+Onion plant,1,1,1,1,Living
+Smoke,0,0,0,0,Non-living
+Wild grass,1,1,1,1,Living
+Ambulance,0,0,0,0,Non-living
+Coconut sapling,1,1,1,1,Living
+Hedgehog,1,1,1,1,Living
+Amaranth plant,1,1,1,1,Living
+Zebra crossing,0,0,0,0,Non-living
+Stag beetle,1,1,1,1,Living
+Aluminium,0,0,0,0,Non-living
+Hair band,0,0,0,0,Non-living
+Glow worm,1,1,1,1,Living
+T-shirt,0,0,0,0,Non-living
+Piranha,1,1,1,1,Living
+Fir tree,1,1,1,1,Living
+Rubber plant,1,1,1,1,Living
+Cabbage plant,1,1,1,1,Living
+Napkin,0,0,0,0,Non-living
+Medicine bottle,0,0,0,0,Non-living
+Tower,0,0,0,0,Non-living
+Lotus,1,1,1,1,Living
+Poppy,1,1,1,1,Living
+Reed,1,1,1,1,Living
+Bookshelf,0,0,0,0,Non-living
+Lemongrass,1,1,1,1,Living
+Rattlesnake,1,1,1,1,Living
+Table,0,0,0,0,Non-living
+Teddy bear,0,0,0,0,Non-living
+Ceiling,0,0,0,0,Non-living
+Camping tent,0,0,0,0,Non-living
+Drumstick tree,1,1,1,1,Living
+Ribbon,0,0,0,0,Non-living
+Pine tree,1,1,1,1,Living
+Cow,1,1,1,1,Living
+Stone,0,0,0,0,Non-living
+Plastic toy,0,0,0,0,Non-living
+Iron box,0,0,0,0,Non-living
+Sickle,0,0,0,0,Non-living
+Lavender,1,1,1,1,Living
+Blueberry bush,1,1,1,1,Living
+Flower pot,0,0,0,0,Non-living
+Remote car,0,0,0,0,Non-living
+Papaya tree,1,1,1,1,Living
+Kitten,1,1,1,1,Living
+Lizard,1,1,1,1,Living
+Bullock cart,0,0,0,0,Non-living
+Gas stove,0,0,0,0,Non-living
+Glue stick,0,0,0,0,Non-living
+Cuttlefish,1,1,1,1,Living
+Spinach plant,1,1,1,1,Living
+Toad,1,1,1,1,Living
+Monument,0,0,0,0,Non-living
+Bonsai,1,1,1,1,Living
+Black ant,1,1,1,1,Living
+Oyster mushroom,1,1,1,1,Living
+Peepal sapling,1,1,1,1,Living
+Sea,0,0,0,0,Non-living
+Gooseberry bush,1,1,1,1,Living
+Rubber tree,1,1,1,1,Living
+Jacket,0,0,0,0,Non-living
+Pressure cooker,0,0,0,0,Non-living
+Date palm,1,1,1,1,Living
+Boot,0,0,0,0,Non-living
+Plastic chair,0,0,0,0,Non-living
+Bullfrog,1,1,1,1,Living
+Beach,0,0,0,0,Non-living
+Lens,0,0,0,0,Non-living
+Weaver bird,1,1,1,1,Living
+Algae,1,1,1,1,Living
+Parakeet,1,1,1,1,Living
+Fog,0,0,0,0,Non-living
+Praying mantis,1,1,1,1,Living
+Crane,1,1,1,1,Living
+Snake gourd plant,1,1,1,1,Living
+Pitcher,0,0,0,0,Non-living
+Bear,1,1,1,1,Living
+Peeler,0,0,0,0,Non-living
+Baobab tree,1,1,1,1,Living
+Shark,1,1,1,1,Living
+Cap,0,0,0,0,Non-living
+Water strider,1,1,1,1,Living
+Lever,0,0,0,0,Non-living
+Library book,0,0,0,0,Non-living
+Computer mouse,0,0,0,0,Non-living
+Squirrel,1,1,1,1,Living
+Finch,1,1,1,1,Living
+Papyrus plant,1,1,1,1,Living
+Trousers,0,0,0,0,Non-living
+Gate arch,0,0,0,0,Non-living
+Vanilla plant,1,1,1,1,Living
+Ashoka tree,1,1,1,1,Living
+Starling,1,1,1,1,Living
+Ladle,0,0,0,0,Non-living
+Banyan tree,1,1,1,1,Living
+Mosquito,1,1,1,1,Living
+Armadillo,1,1,1,1,Living
+CD,0,0,0,0,Non-living
+Wet wipes,0,0,0,0,Non-living
+Photocopier,0,0,0,0,Non-living
+Tube light,0,0,0,0,Non-living
+Stethoscope,0,0,0,0,Non-living
+Rubber band,0,0,0,0,Non-living
+Iris,1,1,1,1,Living
+Broom,0,0,0,0,Non-living
+Trout,1,1,1,1,Living
+Raccoon,1,1,1,1,Living
+Raspberry bush,1,1,1,1,Living
+Water hyacinth,1,1,1,1,Living
+Mattress,0,0,0,0,Non-living
+Tent,0,0,0,0,Non-living
+Skipping rope,0,0,0,0,Non-living
+Cat,1,1,1,1,Living
+Soil,0,0,0,0,Non-living
+Fork,0,0,0,0,Non-living
+Mud brick,0,0,0,0,Non-living
+Watermelon plant,1,1,1,1,Living
+Traffic light,0,0,0,0,Non-living
+Falcon,1,1,1,1,Living
+Cypress tree,1,1,1,1,Living
+Grandfather,1,1,1,1,Living
+Kapok tree,1,1,1,1,Living
+Peahen,1,1,1,1,Living
+Spider plant,1,1,1,1,Living
+Otter,1,1,1,1,Living
+Tongs,0,0,0,0,Non-living
+Raft,0,0,0,0,Non-living
+Biscuit packet,0,0,0,0,Non-living
+Broccoli plant,1,1,1,1,Living
+Toy boat,0,0,0,0,Non-living
+Sandalwood tree,1,1,1,1,Living
+Bedsheet,0,0,0,0,Non-living
+Pinwheel,0,0,0,0,Non-living
+Grape vine,1,1,1,1,Living
+Wood apple tree,1,1,1,1,Living
+Tilapia,1,1,1,1,Living
+Quartz,0,0,0,0,Non-living
+Pelican,1,1,1,1,Living
+Playing cards,0,0,0,0,Non-living
+Apricot tree,1,1,1,1,Living
+Sunflower,1,1,1,1,Living
+Cluster bean plant,1,1,1,1,Living
+Magnolia,1,1,1,1,Living
+Band-aid,0,0,0,0,Non-living
+Road divider,0,0,0,0,Non-living
+Shelf,0,0,0,0,Non-living
+Threshing machine,0,0,0,0,Non-living
+Wrist watch,0,0,0,0,Non-living
+Sesame plant,1,1,1,1,Living
+Sharpener,0,0,0,0,Non-living
+Sardine,1,1,1,1,Living
+Lemon tree,1,1,1,1,Living
+Torch light,0,0,0,0,Non-living
+Tulsi,1,1,1,1,Living
+Football,0,0,0,0,Non-living
+Mop,0,0,0,0,Non-living
+Areca palm,1,1,1,1,Living
+Clam,1,1,1,1,Living
+Sailboat,0,0,0,0,Non-living
+Cycle rickshaw,0,0,0,0,Non-living
+Whale,1,1,1,1,Living
+Roof,0,0,0,0,Non-living
+Coconut tree,1,1,1,1,Living
+Pebble,0,0,0,0,Non-living
+Whistle,0,0,0,0,Non-living
+Book,0,0,0,0,Non-living
+Langur,1,1,1,1,Living
+Plastic spoon,0,0,0,0,Non-living
+Notebook,0,0,0,0,Non-living
+Staircase,0,0,0,0,Non-living
+Well water,0,0,0,0,Non-living
+Rain,0,0,0,0,Non-living
+Guitar,0,0,0,0,Non-living
+Bandage,0,0,0,0,Non-living
+Cicada,1,1,1,1,Living
+Goose,1,1,1,1,Living
+Hippopotamus,1,1,1,1,Living
